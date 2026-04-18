@@ -122,7 +122,7 @@ Retail-Sales-Forecasting-Inventory-Optimization/
 
 ```bash
 git clone https://github.com/Prashanth-Kulal1/Retail-Sales-Forecasting-Inventory-Optimization.git
-cd retail-forecasting
+cd Retail-Sales-Forecasting-Inventory-Optimization
 ```
 
 ### 2️⃣ Create Virtual Environment
